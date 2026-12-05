@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ppo-copay",
+    "name": "PPO with $30 copay (deductible met)",
+    "planType": "PPO",
+    "deductible": 1000,
+    "deductibleMet": 1000,
+    "copay": 30,
+    "coinsurance": 20,
+    "oopMax": 5000,
+    "amountSpent": 1200
+  },
+  {
+    "id": "hdhp-not-met",
+    "name": "HDHP, deductible not met",
+    "planType": "HDHP",
+    "deductible": 3000,
+    "deductibleMet": 400,
+    "copay": 0,
+    "coinsurance": 20,
+    "oopMax": 6000,
+    "amountSpent": 400
+  },
+  {
+    "id": "oop-reached",
+    "name": "Out-of-pocket max reached",
+    "planType": "PPO",
+    "deductible": 1500,
+    "deductibleMet": 1500,
+    "copay": 40,
+    "coinsurance": 10,
+    "oopMax": 4500,
+    "amountSpent": 4500
+  }
+]
